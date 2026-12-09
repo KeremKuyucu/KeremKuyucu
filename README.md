@@ -28,4 +28,4 @@
 ### 🚀 About Me  
 - I'm a student deeply passionate about software development  
 - I build Mobile Apps
-- Reach me at: [contact@keremkk.com.tr](mailto:contact@keremkk.com.tr)
+- Reach me at: [contact@keremkuyucu.com.tr](mailto:contact@keremkuyucu.com.tr)
