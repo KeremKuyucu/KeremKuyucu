@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="40" viewBox="0 0 184 40" role="img" aria-label="GitHub Sponsors">
+  <style>
+    :root { --bg: #ECE6F0; --fg: #1D1B20; --stroke: #CAC4D0; --heart: #6750A4; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #2B2930; --fg: #E6E0E9; --stroke: #49454F; --heart: #D0BCFF; } }
+    text { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: var(--fg); }
+    .icon { fill: none; stroke: var(--heart); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x="0.75" y="0.75" width="182.5" height="38.5" rx="19.25" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1" />
+  <path class="icon" d="M29.5 26.2s-7-4.3-7-9.1a3.8 3.8 0 0 1 6.7-2.4l.3.4.3-.4a3.8 3.8 0 0 1 6.7 2.4c0 4.8-7 9.1-7 9.1z" />
+  <text x="47" y="24.5">GitHub Sponsors</text>
+</svg>

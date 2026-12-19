@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Tech Stack">
+  <style>
+    :root {
+      --surface-container: #F3EDF7;
+      --outline-variant: #CAC4D0;
+      --on-surface: #1D1B20;
+      --on-surface-variant: #49454F;
+      --chip-bg: #E8DEF8;
+      --chip-fg: #1D192B;
+      --chip-primary-bg: #EADDFF;
+      --chip-primary-fg: #21005D;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface-container: #211F26;
+        --outline-variant: #49454F;
+        --on-surface: #E6E0E9;
+        --on-surface-variant: #CAC4D0;
+        --chip-bg: #2B2930;
+        --chip-fg: #E6E0E9;
+        --chip-primary-bg: #4F378B;
+        --chip-primary-fg: #EADDFF;
+      }
+    }
+    text { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    .card { fill: var(--surface-container); stroke: var(--outline-variant); stroke-width: 1; }
+    .heading { fill: var(--on-surface); font-size: 16px; font-weight: 700; }
+    .chip { fill: var(--chip-bg); }
+    .chip-p { fill: var(--chip-primary-bg); }
+    .chip-t { fill: var(--chip-fg); font-size: 13px; font-weight: 600; }
+    .chip-pt { fill: var(--chip-primary-fg); font-size: 13px; font-weight: 600; }
+  </style>
+
+  <rect class="card" x="1" y="1" width="898" height="174" rx="28" ry="28" />
+  <text class="heading" x="44" y="46">Tech Stack</text>
+
+  <!-- Row 1 -->
+  <rect class="chip-p" x="44" y="68" width="84" height="34" rx="17" />
+  <text class="chip-pt" x="86" y="90" text-anchor="middle">Flutter</text>
+
+  <rect class="chip-p" x="138" y="68" width="68" height="34" rx="17" />
+  <text class="chip-pt" x="172" y="90" text-anchor="middle">Dart</text>
+
+  <rect class="chip-p" x="216" y="68" width="82" height="34" rx="17" />
+  <text class="chip-pt" x="257" y="90" text-anchor="middle">C++20</text>
+
+  <rect class="chip" x="308" y="68" width="48" height="34" rx="17" />
+  <text class="chip-t" x="332" y="90" text-anchor="middle">C</text>
+
+  <rect class="chip" x="366" y="68" width="88" height="34" rx="17" />
+  <text class="chip-t" x="410" y="90" text-anchor="middle">Next.js</text>
+
+  <rect class="chip" x="464" y="68" width="110" height="34" rx="17" />
+  <text class="chip-t" x="519" y="90" text-anchor="middle">TypeScript</text>
+
+  <rect class="chip" x="584" y="68" width="88" height="34" rx="17" />
+  <text class="chip-t" x="628" y="90" text-anchor="middle">Node.js</text>
+
+  <rect class="chip" x="682" y="68" width="118" height="34" rx="17" />
+  <text class="chip-t" x="741" y="90" text-anchor="middle">PostgreSQL</text>
+
+  <!-- Row 2 -->
+  <rect class="chip" x="44" y="114" width="104" height="34" rx="17" />
+  <text class="chip-t" x="96" y="136" text-anchor="middle">Supabase</text>
+
+  <rect class="chip" x="158" y="114" width="96" height="34" rx="17" />
+  <text class="chip-t" x="206" y="136" text-anchor="middle">Firebase</text>
+
+  <rect class="chip" x="264" y="114" width="90" height="34" rx="17" />
+  <text class="chip-t" x="309" y="136" text-anchor="middle">Arduino</text>
+
+  <rect class="chip" x="364" y="114" width="82" height="34" rx="17" />
+  <text class="chip-t" x="405" y="136" text-anchor="middle">ESP32</text>
+
+  <rect class="chip" x="456" y="114" width="82" height="34" rx="17" />
+  <text class="chip-t" x="497" y="136" text-anchor="middle">Vercel</text>
+
+  <rect class="chip" x="548" y="114" width="110" height="34" rx="17" />
+  <text class="chip-t" x="603" y="136" text-anchor="middle">Cloudflare</text>
+</svg>

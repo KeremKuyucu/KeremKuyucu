@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="40" viewBox="0 0 210 40" role="img" aria-label="Email: contact@kuyucu.dev">
+  <style>
+    :root { --bg: #E8DEF8; --fg: #1D192B; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #4A4458; --fg: #E8DEF8; } }
+    text { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: var(--fg); }
+    .icon { fill: none; stroke: var(--fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x="0" y="0" width="210" height="40" rx="20" fill="var(--bg)" />
+  <rect class="icon" x="20" y="13.5" width="16" height="13" rx="2.5" />
+  <polyline class="icon" points="20.8,14.5 28,20.5 35.2,14.5" />
+  <text x="45" y="24.5">contact@kuyucu.dev</text>
+</svg>

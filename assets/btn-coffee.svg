@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="40" viewBox="0 0 184 40" role="img" aria-label="Buy Me a Coffee">
+  <style>
+    :root { --bg: #EADDFF; --fg: #21005D; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #4F378B; --fg: #EADDFF; } }
+    text { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: var(--fg); }
+    .icon { fill: none; stroke: var(--fg); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x="0" y="0" width="184" height="40" rx="20" fill="var(--bg)" />
+  <path class="icon" d="M22 16h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5v-6z" />
+  <path class="icon" d="M33 17.5h1.5a2.5 2.5 0 0 1 0 5H33" />
+  <line class="icon" x1="20.5" y1="27" x2="34.5" y2="27" />
+  <text x="46" y="24.5">Buy Me a Coffee</text>
+</svg>
