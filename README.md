@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://kuyucu.dev"><img src="https://img.shields.io/badge/Portfolio-kuyucu.dev-4F378B?style=flat-square&labelColor=211F26&logo=googlechrome&logoColor=D0BCFF" alt="Portfolio" /></a>&nbsp;
-  <a href="mailto:contact@kuyucu.dev"><img src="https://img.shields.io/badge/Email-contact%40kuyucu.dev-4A4458?style=flat-square&labelColor=211F26&logo=gmail&logoColor=D0BCFF" alt="Email" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/kerem-kuyucu/"><img src="https://img.shields.io/badge/LinkedIn-kerem--kuyucu-4A4458?style=flat-square&labelColor=211F26&logo=linkedin&logoColor=D0BCFF" alt="LinkedIn" /></a>
+  <a href="mailto:contact@kuyucu.dev"><img src="https://img.shields.io/badge/Email-contact%40kuyucu.dev-4A4458?style=flat-square&labelColor=211F26&logo=gmail&logoColor=D0BCFF" alt="Email" /></a>
 </p>
 
 ---
@@ -14,9 +13,9 @@
 
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| [**GeoGame**](https://github.com/KeremKuyucu/GeoGame) | Geography quiz game with 7 game modes, 7 languages, offline play, and Supabase leaderboards. | `Flutter` `Dart` `Supabase` | [Web](https://geogame.kuyucu.dev/) · [Play Store](https://play.google.com/store/apps/details?id=com.keremkuyucu.geogame) |
-| [**Okey Defteri**](https://github.com/KeremKuyucu/OkeyDefteri) | Okey 101 score tracker with single-tap penalty entry, tile calculator, and paired table support. | `Flutter` `Dart` | [Web](https://okey.kuyucu.dev/) · [Play Store](https://play.google.com/store/apps/details?id=com.keremkuyucu.okey_defteri) |
-| [**DiscordStorage**](https://github.com/KeremKuyucu/DiscordStorage) | Windows desktop client that splits files into SHA-256 verified chunks stored across Discord channels, with DPAPI token encryption. | `Flutter` `Dart FFI` | [Share Proxy](https://github.com/KeremKuyucu/discordStorage-share) · [Live](https://discordstorage-share.vercel.app/) |
+| [**GeoGame**](https://github.com/KeremKuyucu/GeoGame) | Geography quiz game with 7 game modes, 7 languages, offline play, and Supabase leaderboards. | `Flutter` `Dart` `Supabase` | [Web](https://geogame.kuyucu.dev/)<br>[Play Store](https://play.google.com/store/apps/details?id=com.keremkuyucu.geogame) |
+| [**Okey Defteri**](https://github.com/KeremKuyucu/OkeyDefteri) | Okey 101 score tracker with single-tap penalty entry, tile calculator, and paired table support. | `Flutter` `Dart` | [Web](https://okey.kuyucu.dev/)<br>[Play Store](https://play.google.com/store/apps/details?id=com.keremkuyucu.okey_defteri) |
+| [**DiscordStorage**](https://github.com/KeremKuyucu/DiscordStorage) | Windows desktop client that splits files into SHA-256 verified chunks stored across Discord channels, with DPAPI token encryption. | `Flutter` `Dart FFI` | [Share Proxy](https://github.com/KeremKuyucu/discordStorage-share)<br>[Live](https://discordstorage-share.vercel.app/) |
 | [**Copilot Button**](https://github.com/KeremKuyucu/copilot-button) | C++20 Win32 tray utility that remaps the Windows Copilot key to multi-tap mic, media, and custom actions. | `C++20` `Win32 API` | [Details](https://kuyucu.dev/projects/copilot-button) |
 | [**EGL Yıllık**](https://github.com/KeremKuyucu/egl-yillik) | Graduation yearbook web app with time-locked memory vaults, peer voting, and 4-tier Supabase RLS. | `Next.js` `TypeScript` `Supabase` | [Details](https://kuyucu.dev/projects/eglyillik) |
 | [**kuyucu.dev**](https://github.com/KeremKuyucu/kuyucu.dev) | Bilingual (EN/TR) personal portfolio powering `kuyucu.dev`. | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://kuyucu.dev) |
