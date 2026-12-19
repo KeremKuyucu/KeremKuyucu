@@ -19,7 +19,7 @@
 | [**DiscordStorage**](https://github.com/KeremKuyucu/DiscordStorage) | Windows desktop client that splits files into SHA-256 verified chunks stored across Discord channels, with DPAPI token encryption. | `Flutter` `Dart FFI` | [Share Proxy](https://github.com/KeremKuyucu/discordStorage-share) · [Live](https://discordstorage-share.vercel.app/) |
 | [**Copilot Button**](https://github.com/KeremKuyucu/copilot-button) | C++20 Win32 tray utility that remaps the Windows Copilot key to multi-tap mic, media, and custom actions. | `C++20` `Win32 API` | [Details](https://kuyucu.dev/projects/copilot-button) |
 | [**EGL Yıllık**](https://github.com/KeremKuyucu/egl-yillik) | Graduation yearbook web app with time-locked memory vaults, peer voting, and 4-tier Supabase RLS. | `Next.js` `TypeScript` `Supabase` | [Details](https://kuyucu.dev/projects/eglyillik) |
-| [**keremkuyucu-website**](https://github.com/KeremKuyucu/keremkuyucu-website) | Bilingual (EN/TR) personal portfolio powering `kuyucu.dev`. | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://kuyucu.dev) |
+| [**kuyucu.dev**](https://github.com/KeremKuyucu/kuyucu.dev) | Bilingual (EN/TR) personal portfolio powering `kuyucu.dev`. | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://kuyucu.dev) |
 
 ### Tech Stack
 
