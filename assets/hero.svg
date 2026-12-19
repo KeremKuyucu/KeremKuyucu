@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Kerem Kuyucu — Material 3 Profile Header">
+  <style>
+    :root {
+      --surface: #FEF7FF;
+      --surface-container: #F3EDF7;
+      --surface-container-high: #ECE6F0;
+      --primary: #6750A4;
+      --primary-container: #EADDFF;
+      --on-primary-container: #21005D;
+      --secondary-container: #E8DEF8;
+      --on-secondary-container: #1D192B;
+      --on-surface: #1D1B20;
+      --on-surface-variant: #49454F;
+      --outline-variant: #CAC4D0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #141218;
+        --surface-container: #211F26;
+        --surface-container-high: #2B2930;
+        --primary: #D0BCFF;
+        --primary-container: #4F378B;
+        --on-primary-container: #EADDFF;
+        --secondary-container: #4A4458;
+        --on-secondary-container: #E8DEF8;
+        --on-surface: #E6E0E9;
+        --on-surface-variant: #CAC4D0;
+        --outline-variant: #49454F;
+      }
+    }
+    text {
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+    .card {
+      fill: var(--surface-container);
+      stroke: var(--outline-variant);
+      stroke-width: 1;
+    }
+    .avatar-bg { fill: var(--primary-container); }
+    .avatar-text { fill: var(--on-primary-container); font-size: 26px; font-weight: 700; }
+    .title { fill: var(--on-surface); font-size: 36px; font-weight: 700; letter-spacing: -0.5px; }
+    .subtitle { fill: var(--on-surface-variant); font-size: 16px; font-weight: 500; }
+    .body { fill: var(--on-surface-variant); font-size: 14px; font-weight: 400; }
+    .chip-primary { fill: var(--primary-container); }
+    .chip-primary-text { fill: var(--on-primary-container); font-size: 12px; font-weight: 600; }
+    .chip-secondary { fill: var(--secondary-container); }
+    .chip-secondary-text { fill: var(--on-secondary-container); font-size: 12px; font-weight: 600; }
+    .accent-orb { fill: var(--primary); opacity: 0.10; }
+  </style>
+
+  <!-- Surface Container Card (28dp corner radius) -->
+  <rect class="card" x="1" y="1" width="898" height="258" rx="28" ry="28" />
+
+  <!-- Subtle M3 decorative tonal shapes -->
+  <circle class="accent-orb" cx="845" cy="40" r="110" />
+  <circle class="accent-orb" cx="760" cy="245" r="75" />
+
+  <!-- M3 Monogram Avatar -->
+  <circle class="avatar-bg" cx="78" cy="84" r="36" />
+  <text class="avatar-text" x="78" y="93" text-anchor="middle">KK</text>
+
+  <!-- Headline & Subtitle -->
+  <text class="title" x="136" y="79">Kerem Kuyucu</text>
+  <text class="subtitle" x="136" y="108">Electrical &amp; Electronics Engineering Student · Software Developer</text>
+
+  <!-- Body -->
+  <text class="body" x="44" y="156">Bilecik Şeyh Edebali University · Shipping end-to-end software across mobile, Windows desktop, and web.</text>
+  <text class="body" x="44" y="178">Started in embedded systems (Arduino, ESP32, C++) · Deneyap Graduate · TÜBİTAK 2204-A Regional 3rd Place.</text>
+
+  <!-- M3 Tonal Chips (pill radius) -->
+  <rect class="chip-primary" x="44" y="200" width="104" height="32" rx="16" />
+  <text class="chip-primary-text" x="96" y="220" text-anchor="middle">Flutter / Dart</text>
+
+  <rect class="chip-secondary" x="158" y="200" width="114" height="32" rx="16" />
+  <text class="chip-secondary-text" x="215" y="220" text-anchor="middle">C++20 / Win32</text>
+
+  <rect class="chip-secondary" x="282" y="200" width="112" height="32" rx="16" />
+  <text class="chip-secondary-text" x="338" y="220" text-anchor="middle">Next.js / TS</text>
+
+  <rect class="chip-secondary" x="404" y="200" width="96" height="32" rx="16" />
+  <text class="chip-secondary-text" x="452" y="220" text-anchor="middle">Supabase</text>
+
+  <rect class="chip-secondary" x="510" y="200" width="102" height="32" rx="16" />
+  <text class="chip-secondary-text" x="561" y="220" text-anchor="middle">ESP32 / C</text>
+</svg>
