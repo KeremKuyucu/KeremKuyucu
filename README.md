@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Kerem Kuyucu — Software Developer" width="100%" />
+  <img src="./assets/hero.svg" alt="Kerem Kuyucu, Electrical &amp; Electronics Engineering Student and Software Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+  <img src="./assets/tech-stack.svg" alt="Tech stack. Mobile: Flutter, Dart. Desktop: C++20, Win32 API. Web: Next.js, TypeScript, Node.js. Backend: PostgreSQL, Supabase, Firebase. Embedded: C, ESP32, Arduino. Hosting: Vercel, Cloudflare." width="100%" />
 </p>
 
 <p align="center">
